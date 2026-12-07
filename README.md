@@ -39,7 +39,11 @@
 
 ---
 
-## 🎧 1-Minute Studio Voice Samples (All 9 Turkish Voices — 24 kHz)
+## 🎧 1-Minute Studio Voice Samples
+
+> 🎧 **[Open Instant 9-Voice Audio Player (Play all 9 1-minute samples directly in browser)](https://enpeai.github.io/enpe-ai-tts/)**
+
+ (All 9 Turkish Voices — 24 kHz)
 
 All 9 samples below were generated directly with `Enpe AI TTS Studio (16-step FP32)` using a continuous **1-minute Turkish showcase script** ([`ornek_sesler/vitrin_metni.txt`](ornek_sesler/vitrin_metni.txt)):
 
