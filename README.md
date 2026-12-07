@@ -39,25 +39,21 @@
 
 ---
 
-## 🎧 1-Minute Studio Voice Samples
+## 🎧 1-Minute Studio Voice Samples (All 9 Turkish Voices — 24 kHz)
 
-> 🎧 **[Open Instant 9-Voice Audio Player (Play all 9 1-minute samples directly in browser)](https://enpeai.github.io/enpe-ai-tts/)**
+All 9 samples below were generated with `Enpe AI TTS Studio (16-step FP32)` using a continuous **1-minute Turkish showcase script** ([`vitrin_metni.txt`](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/vitrin_metni.txt?download=)):
 
- (All 9 Turkish Voices — 24 kHz)
-
-All 9 samples below were generated directly with `Enpe AI TTS Studio (16-step FP32)` using a continuous **1-minute Turkish showcase script** ([`ornek_sesler/vitrin_metni.txt`](ornek_sesler/vitrin_metni.txt)):
-
-| Voice ID | Gender | Modes | 1-Minute Studio Audio |
+| Voice ID | Gender | Modes | Direct Play & Auto Download (1-Minute Studio) |
 | :--- | :---: | :---: | :--- |
-| `erkek_1` | Male 1 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_1_1dk.wav) (3.7 MB) |
-| `erkek_2` | Male 2 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_2_1dk.wav) (4.0 MB) |
-| `erkek_3` | Male 3 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_3_1dk.wav) (3.9 MB) |
-| `erkek_4` | Male 4 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_4_1dk.wav) (4.0 MB) |
-| `erkek_5` | Male 5 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_5_1dk.wav) (3.6 MB) |
-| `kadin_1` | Female 1 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_1_1dk.wav) (4.0 MB) |
-| `kadin_2` | Female 2 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_2_1dk.wav) (3.8 MB) |
-| `kadin_3` | Female 3 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_3_1dk.wav) (4.0 MB) |
-| `kadin_4` | Female 4 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_4_1dk.wav) (3.8 MB) |
+| `erkek_1` | Male 1 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_erkek_1_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (3.7 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_erkek_1_1dk.wav?download=) |
+| `erkek_2` | Male 2 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_erkek_2_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (4.0 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_erkek_2_1dk.wav?download=) |
+| `erkek_3` | Male 3 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_erkek_3_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (3.9 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_erkek_3_1dk.wav?download=) |
+| `erkek_4` | Male 4 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_erkek_4_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (4.0 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_erkek_4_1dk.wav?download=) |
+| `erkek_5` | Male 5 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_erkek_5_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (3.6 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_erkek_5_1dk.wav?download=) |
+| `kadin_1` | Female 1 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_kadin_1_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (4.0 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_kadin_1_1dk.wav?download=) |
+| `kadin_2` | Female 2 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_kadin_2_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (3.8 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_kadin_2_1dk.wav?download=) |
+| `kadin_3` | Female 3 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_kadin_3_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (4.0 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_kadin_3_1dk.wav?download=) |
+| `kadin_4` | Female 4 | `turbo6` & `studio` | [▶ Play](https://huggingface.co/Enpeai/enpe-ai-tts/resolve/main/ornekler/enpe_studio_kadin_4_1dk.wav) &nbsp;•&nbsp; [⬇️ Download WAV (3.8 MB)](https://github.com/Enpeai/enpe-ai-tts/raw/main/ornek_sesler/enpe_studio_kadin_4_1dk.wav?download=) |
 
 ---
 
