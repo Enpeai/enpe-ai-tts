@@ -1,0 +1,8 @@
+Merhaba! Şu an dinlediğiniz bu ses, sıfırdan eğitilen yirmi altı milyon parametreli Enpe yapay zekâ seslendirme modeliyle üretildi.
+Bu model tamamen açık kaynak bileşenlerle geliştirildi ve hiçbir internet bağlantısına ihtiyaç duymadan, tek bir tarayıcı dosyasından bile çalışabiliyor.
+Özellikle Türkçe dil yapısına, vurgulara ve doğal konuşma ritmine odaklanarak saatlerce temiz ses verisiyle eğitildi.
+Sabah erken saatlerde pencereyi açtığınızda içeri dolan o taze rüzgâr gibi, yapay zekâ seslerinin de kulağa sade, berrak ve yormadan ulaşması çok önemlidir.
+Uzun hikâyeleri, eğitim içeriklerini, haber bültenlerini veya günlük notları okurken cümleler arasındaki nefes payları ve duraklamalar otomatik olarak ayarlanır.
+Böylece birkaç paragraftan oluşan uzun metinlerde bile konuşma hızı bozulmadan, baştan sona tutarlı bir akış korunur.
+Saat on beş otuz itibarıyla yapılan resmî kalite testlerinde, kendi boyutundaki hafif modeller arasında çok yüksek doğallık puanlarına ulaşıldı.
+Bu vitrin kaydı, her sesin gerçek performansını şeffaf biçimde duyabilmeniz için hazırlanmış yaklaşık bir dakikalık kesintisiz bir örnektir.
