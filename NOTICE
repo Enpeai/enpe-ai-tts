@@ -1,9 +1,9 @@
 Enpe AI TTS v1.0
-Telif Hakkı 2026 Enpe AI
+Copyright 2026 Enpe AI
 
-Bu ürün Apache-2.0, MIT ve CC BY 4.0 lisanslı şu açık kaynak bileşenleri içerir:
+This product includes open-source software, weights, and dataset attributions:
 - Enpe AI TTS v1.0 (https://huggingface.co/Enpeai/enpe-ai-tts) — Apache-2.0
-- Vocos 24 kHz (charactr/vocos-mel-24khz) — MIT Lisansı
-- normalizer-tr — Apache-2.0 Lisansı
+- Vocos 24 kHz (charactr/vocos-mel-24khz) — MIT License
+- normalizer-tr — Apache-2.0 License
 - antalia-voice-corpus — CC BY 4.0
 - alania-tr-250h-24k — CC BY 4.0

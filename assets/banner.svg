@@ -26,8 +26,8 @@
     <line x1="1035" y1="115" x2="1035" y2="205"/><line x1="1060" y1="75" x2="1060" y2="245"/>
     <line x1="1085" y1="100" x2="1085" y2="220"/><line x1="1110" y1="130" x2="1110" y2="190"/>
   </g>
-  <text x="600" y="125" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#accent)" letter-spacing="2">ENPE AI TTS</text>
-  <text x="600" y="175" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Sıfırdan Eğitilmiş 26.3M Türkçe Yapay Zeka Ses Motoru</text>
-  <rect x="245" y="208" width="710" height="44" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <text x="600" y="236" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94a3b8">84 MB INT8 ONNX  •  12.19x CPU Hızı  •  9 Stüdyo Sesi (24 kHz)  •  %100 İnternetsiz</text>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#accent)" letter-spacing="2">ENPE AI TTS</text>
+  <text x="600" y="176" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Ultra-Lightweight 26.3M Turkish Flow-Matching Text-to-Speech</text>
+  <rect x="275" y="208" width="650" height="44" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="600" y="236" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94a3b8">84 MB INT8 ONNX  •  12.19x CPU Speed  •  9 Voices (24 kHz)  •  100% Offline  •  Apache-2.0</text>
 </svg>

@@ -1,114 +1,116 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Enpe AI TTS Afişi" width="100%" />
+  <img src="assets/logo.png" alt="Enpe AI Logo" width="128" style="border-radius: 24px;" />
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/Enpeai/enpe-ai-tts-demo"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20Canl%C4%B1%20Demo-%25100%20%C4%B0nternetsiz%20Taray%C4%B1c%C4%B1-22c55e?style=for-the-badge" alt="Canlı Demo"/></a>
-  <a href="https://huggingface.co/Enpeai/enpe-ai-tts"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Model%20Dosyalar%C4%B1-ONNX%20%2B%20PyTorch-3b82f6?style=for-the-badge" alt="Hugging Face"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-Apache--2.0-f59e0b?style=for-the-badge" alt="Lisans"/></a>
-  <img src="https://img.shields.io/badge/Parametre-26.3M-8b5cf6?style=for-the-badge" alt="26.3M"/>
-  <img src="https://img.shields.io/badge/CPU%20H%C4%B1z%C4%B1-12.19x%20Canl%C4%B1-06b6d4?style=for-the-badge" alt="12.19x CPU"/>
+  <img src="assets/banner.svg" alt="Enpe AI TTS Banner" width="100%" />
 </p>
 
 <p align="center">
-  <b>Türkiye'den bağımsız bir geliştirici tarafından sıfırdan eğitilmiştir — Enpe AI</b><br/>
-  <i>Tarayıcıda ve normal işlemcide (CPU) %100 internetsiz çalışan, 84 MB boyutunda açık kaynak Türkçe yapay zeka ses motoru.</i>
+  <a href="https://huggingface.co/spaces/Enpeai/enpe-ai-tts-demo"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20Live%20Demo-100%25%20In--Browser-22c55e?style=for-the-badge" alt="Live Demo"/></a>
+  <a href="https://huggingface.co/Enpeai/enpe-ai-tts"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Weights-ONNX%20%2B%20PyTorch-3b82f6?style=for-the-badge" alt="Hugging Face"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-f59e0b?style=for-the-badge" alt="License"/></a>
+  <img src="https://img.shields.io/badge/Params-26.3M-8b5cf6?style=for-the-badge" alt="26.3M"/>
+  <img src="https://img.shields.io/badge/CPU%20Speed-12.19x%20Realtime-06b6d4?style=for-the-badge" alt="12.19x CPU"/>
+</p>
+
+<p align="center">
+  <b>Built from scratch by an independent developer from Türkiye — Enpe AI</b><br/>
+  <i>An 84 MB open-source Turkish neural TTS engine running 100% offline in the browser or on standard CPUs.</i>
 </p>
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+## ✨ Key Highlights
 
-| Özellik | Açıklama |
+| Feature | Details |
 | :--- | :--- |
-| 🌐 **%100 İnternetsiz & Tarayıcı İçi** | Sunucu veya API bağlantısı olmadan doğrudan Chrome/Safari üzerinde ONNX Runtime Web ile çalışır. |
-| ⚡ **CPU'da 12.19× Canlı Hız** | **Turbo6 INT8 (84 MB)** sürümü, 4 çekirdekli standart bir CPU'da gerçek zamanlıdan **12.19 kat hızlı** (`RTF = 0.082`) ses üretir. |
-| 🎙️ **9 Türkçe Stüdyo Sesi** | 5 erkek (`erkek_1..5`) ve 4 kadın (`kadin_1..4`) olmak üzere 9 farklı **24 kHz** ses sunar. |
-| 🧠 **Conformer-DiT Akış Eşleme** | 6 katmanlı Conformer Kodlayıcı + 3 katmanlı Süre Tahmincisi + 7 katmanlı AdaLN-Zero Conv-DiT Kod Çözücü (26.3M). |
-| ✅ **Ticari Kullanıma Tam Uygun** | Model ve kodlar **Apache-2.0**, ses sentezleyici **MIT**, eğitim verileri **CC BY 4.0** lisanslıdır. |
+| 🌐 **100% Offline & In-Browser** | Runs completely locally in Chrome/Safari via ONNX Runtime Web — zero servers, zero API costs, zero privacy leaks. |
+| ⚡ **Blazing Fast on CPU** | **12.19× faster than realtime** (`RTF = 0.082`) on a 4-thread CPU using **Turbo6 INT8 (84 MB)**. |
+| 🎙️ **9 Turkish Studio Voices** | 5 male (`erkek_1..5`) + 4 female (`kadin_1..4`) crystal-clear **24 kHz** Turkish voices powered by Vocos. |
+| 🧠 **Conformer-DiT Flow Matching** | 6-layer Conformer Encoder + 3-layer Conv Duration Predictor + 7-layer AdaLN-Zero Conv-DiT Decoder (26.3M params). |
+| ✅ **100% Commercial Friendly** | **Apache-2.0** weights & code, **MIT** vocoder, **CC BY 4.0** training datasets — zero GPL, zero NC, zero SA. |
 
 ---
 
-## 🎮 Kurulumsuz Canlı Tarayıcı Demosu
+## 🎮 Try It Live Right Now (Zero Installation!)
 
-> 👉 **[Hugging Face Spaces Üzerinden 10 Saniyede Hemen Dene](https://huggingface.co/spaces/Enpeai/enpe-ai-tts-demo)**
-
----
-
-## 🎧 9 Sesin Tamamının 1 Dakikalık Örnek Kayıtları (`24 kHz Studio`)
-
-Tüm sesler doğrudan `Enpe AI TTS Studio (16 adım)` ile üretilmiş **1'er dakikalık kesintisiz örneklerdir** (`ornek_sesler/` klasörü):
-
-| Ses Kimliği | Ses Adı | Desteklenen Modlar | 1 Dakikalık Orijinal Kayıt |
-| :--- | :--- | :---: | :--- |
-| `erkek_1` | Erkek 1 (Erkek) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_erkek_1_1dk.wav) (3.7 MB) |
-| `erkek_2` | Erkek 2 (Erkek) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_erkek_2_1dk.wav) (4.0 MB) |
-| `erkek_3` | Erkek 3 (Erkek) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_erkek_3_1dk.wav) (3.9 MB) |
-| `erkek_4` | Erkek 4 (Erkek) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_erkek_4_1dk.wav) (4.0 MB) |
-| `erkek_5` | Erkek 5 (Erkek) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_erkek_5_1dk.wav) (3.6 MB) |
-| `kadin_1` | Kadın 1 (Kadın) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_kadin_1_1dk.wav) (4.0 MB) |
-| `kadin_2` | Kadın 2 (Kadın) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_kadin_2_1dk.wav) (3.8 MB) |
-| `kadin_3` | Kadın 3 (Kadın) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_kadin_3_1dk.wav) (4.0 MB) |
-| `kadin_4` | Kadın 4 (Kadın) | `turbo6` & `studio` | [🎧 1 Dakikalık Kaydı Dinle / İndir](ornek_sesler/enpe_studio_kadin_4_1dk.wav) (3.8 MB) |
-
-> 📄 Örneklerin okuduğu ortak metin: [`ornek_sesler/vitrin_metni.txt`](ornek_sesler/vitrin_metni.txt)
+> 👉 **[Launch 100% Offline In-Browser Demo on Hugging Face Spaces](https://huggingface.co/spaces/Enpeai/enpe-ai-tts-demo)**
 
 ---
 
-## 📊 Resmî 495 Cümle `Freya-TR-Eval` Karşılaştırma Sonuçları
+## 🎧 1-Minute Studio Voice Samples (All 9 Turkish Voices — 24 kHz)
 
-`freyavoice/freya-tr-eval` veri setinin **495 cümlesinin tamamında** **SpeechMOS (`utmos22_strong`)** ve **16 kHz `openai/whisper-large-v3`** ile 4 çekirdek CPU üzerinde ölçülmüştür:
+All 9 samples below were generated directly with `Enpe AI TTS Studio (16-step FP32)` using a continuous **1-minute Turkish showcase script** ([`ornek_sesler/vitrin_metni.txt`](ornek_sesler/vitrin_metni.txt)):
 
-| Model | Boyut / Parametre | UTMOS22 ↑ | WER ↓ | CER ↓ | Hatasız Cümle ↑ | Hız |
+| Voice ID | Gender | Modes | 1-Minute Studio Audio |
+| :--- | :---: | :---: | :--- |
+| `erkek_1` | Male 1 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_1_1dk.wav) (3.7 MB) |
+| `erkek_2` | Male 2 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_2_1dk.wav) (4.0 MB) |
+| `erkek_3` | Male 3 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_3_1dk.wav) (3.9 MB) |
+| `erkek_4` | Male 4 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_4_1dk.wav) (4.0 MB) |
+| `erkek_5` | Male 5 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_erkek_5_1dk.wav) (3.6 MB) |
+| `kadin_1` | Female 1 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_1_1dk.wav) (4.0 MB) |
+| `kadin_2` | Female 2 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_2_1dk.wav) (3.8 MB) |
+| `kadin_3` | Female 3 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_3_1dk.wav) (4.0 MB) |
+| `kadin_4` | Female 4 | `turbo6` & `studio` | [🎧 Listen / Download 1-min Sample](ornek_sesler/enpe_studio_kadin_4_1dk.wav) (3.8 MB) |
+
+---
+
+## 📊 Official 495-Sentence `Freya-TR-Eval` Benchmark
+
+Evaluated across all **495 sentences** of `freyavoice/freya-tr-eval` using **SpeechMOS (`utmos22_strong`)** and **16 kHz `openai/whisper-large-v3`** on 4-thread CPU ONNX:
+
+| Model | Params / Size | UTMOS22 ↑ | WER ↓ | CER ↓ | Exact Match ↑ | Speed |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **🔥 Enpe AI TTS Studio (16 adım FP32)** | **26.3M / 153 MB** | **3.719** | **2.89%** | **0.62%** | **81.62%** | 2.79× CPU |
-| **⚡ Enpe AI TTS Turbo6 (6 adım INT8)** | **26.3M / 84 MB** | **3.584** | 3.02% | 0.70% | 81.62% | **12.19× CPU** |
-| *Alania-2* | 488M *(18× büyük)* | 3.67 | %1.15–1.51 | — | — | GPU |
-| *Gemini 3.8 Flash* | Bulut API | 3.52–3.61 | %1.23 | — | — | Bulut |
-| *ElevenLabs v4* | Bulut API | 3.30 | %1.43 | — | — | Bulut |
-| *EMA Lightning* | 8.6M *(tek ses)* | 3.30 | %0.92–1.04 | — | — | CPU |
+| **🔥 Enpe AI TTS Studio (16-step FP32)** | **26.3M / 153 MB** | **3.719** | **2.89%** | **0.62%** | **81.62%** | 2.79× CPU |
+| **⚡ Enpe AI TTS Turbo6 (6-step INT8)** | **26.3M / 84 MB** | **3.584** | 3.02% | 0.70% | 81.62% | **12.19× CPU** |
+| *Alania-2* | 488M *(18× larger)* | 3.67 | 1.15–1.51% | — | — | GPU |
+| *Gemini 3.8 Flash* | Cloud API | 3.52–3.61 | 1.23% | — | — | Cloud |
+| *ElevenLabs v4* | Cloud API | 3.30 | 1.43% | — | — | Cloud |
+| *EMA Lightning* | 8.6M *(1 voice)* | 3.30 | 0.92–1.04% | — | — | CPU |
 
 ---
 
-## 🏗️ Model Mimari Akışı
+## 🏗️ Architecture Pipeline
 
 ```mermaid
 flowchart LR
-    A["Türkçe Metin"] --> B["Karakter Sözlüğü (42 token)"]
-    B --> C["6 Katman Conformer Kodlayıcı (d=256)"]
-    S["Ses Kimliği (9 Ses)"] --> C
-    C --> D["3 Katman Evrişimli Süre Tahmincisi"]
-    C --> E["Ön Mel Tahmini (100 kanal)"]
-    D --> F["Uzunluk Düzenleyici"]
+    A["Turkish Text"] --> B["Char Tokenizer (42 vocab)"]
+    B --> C["6L Conformer Encoder (d=256)"]
+    S["Speaker ID (9 Voices)"] --> C
+    C --> D["3L Conv Duration Predictor"]
+    C --> E["Prior Mel Projection (100-bin)"]
+    D --> F["Length Regulator"]
     E --> F
-    F --> G["7 Katman AdaLN-Zero Conv-DiT Akış Eşleme (d=384)<br/>6 Adım Turbo / 16 Adım Stüdyo Örnekleme"]
+    F --> G["7L AdaLN-Zero Conv-DiT Flow Matcher (d=384)<br/>6-step Turbo / 16-step Studio Sway Sampling"]
     S --> G
-    G --> H["Vocos 24 kHz Ses Sentezleyici (MIT)"]
-    H --> I["24 kHz Stüdyo WAV"]
+    G --> H["Vocos 24 kHz Vocoder (MIT)"]
+    H --> I["24 kHz Studio WAV"]
 ```
 
 ---
 
-## 🚀 Hızlı Başlangıç (Python — Ekran Kartı ve PyTorch Gerektirmez!)
+## 🚀 Quick Start (Python — No GPU & No PyTorch Needed!)
 
-### 1. Kurulum
+### 1. Install Lightweight Dependencies
 ```bash
 git clone https://github.com/Enpeai/enpe-ai-tts.git
 cd enpe-ai-tts
 pip install -r requirements.txt
 ```
 
-### 2. Komut Satırından Ses Üretme
+### 2. Generate Speech from CLI
 ```bash
-python enpe_tts.py --text "Merhaba! Ben Enpe AI Türkçe ses motoruyum, tamamen internetsiz çalışıyorum." --voice kadin_1 --mode turbo6 --out merhaba.wav
+python enpe_tts.py --text "Merhaba! Ben Enpe AI Türkçe ses motoruyum, tamamen internetsiz çalışıyorum." --voice kadin_1 --mode turbo6 --out output.wav
 ```
 
-### 3. Python İçinden Kullanım
+### 3. Python API
 ```python
 from enpe_tts import EnpeTTS
 
-# Hugging Face üzerinden 84 MB INT8 ONNX dosyalarını bir kez indirir ve önbelleğe alır
-tts = EnpeTTS(mode="turbo6")  # En yüksek ses netliği için mode="studio" seçebilirsiniz
+# Automatically downloads 84 MB INT8 ONNX from Hugging Face once & caches locally
+tts = EnpeTTS(mode="turbo6")  # Use mode="studio" for 16-step FP32 (UTMOS 3.719)
 
 tts.save(
     "İstanbul Boğazı'nda güneş batarken martı sesleri şehrin uğultusuna karışıyor.",
@@ -117,28 +119,29 @@ tts.save(
 )
 ```
 
-### 4. Tek Komutla 9 Sesin Tamamını Üretme
+### 4. Generate All 9 Voices Locally
 ```bash
 python examples/demo_9_voices.py
 ```
 
 ---
 
-## 📜 Lisans ve Atıflar
+## 📜 License & Attributions
 
-Proje **Apache License 2.0** ile lisanslanmıştır. Ücretli/ticari yazılımlarda kullanım ve kullanıcı cihazlarına çevrimdışı dağıtım [`NOTICE`](NOTICE) dosyasındaki atıflar korunduğu sürece tamamen serbesttir:
+Licensed under the **Apache License 2.0** — commercial integration and offline redistribution are permitted while preserving the notices in [`NOTICE`](NOTICE):
 
-- **Model Ağırlıkları ve Kodlar:** `Enpe AI` (Apache-2.0) — [Hugging Face Sayfası](https://huggingface.co/Enpeai/enpe-ai-tts)
-- **Ses Sentezleyici (Vocoder):** `charactr/vocos-mel-24khz` (MIT)
-- **Metin Düzenleyici:** `normalizer-tr` (Apache-2.0)
-- **Eğitim Veri Setleri:** `antalia-voice-corpus` (CC BY 4.0), `alania-tr-250h-24k` (CC BY 4.0)
+- **Model Weights & Code:** `Enpe AI` (Apache-2.0) — [Hugging Face Model](https://huggingface.co/Enpeai/enpe-ai-tts)
+- **Vocoder:** `charactr/vocos-mel-24khz` (MIT)
+- **Text Normalizer:** `normalizer-tr` (Apache-2.0)
+- **Datasets:** `antalia-voice-corpus` (CC BY 4.0), `alania-tr-250h-24k` (CC BY 4.0)
 
 ---
 
-## 💼 Kurumsal / Özel Ses ve Yeni Nesil Enpe Pro Talepleri
+## 💼 Commercial / Custom Voices & Next-Gen Enpe Pro
 
-Markanıza özel ses eğitimi, çoklu duygu/İngilizce/ses klonlama destekli yeni nesil **Enpe Pro** modelleri veya kurumsal lisanslama için **[Hugging Face Tartışma Sayfasından](https://huggingface.co/Enpeai/enpe-ai-tts/discussions)** ulaşabilirsiniz.
+Interested in custom brand voices, next-generation **Enpe Pro** models (multi-emotion, bilingual, voice cloning, 48 kHz studio mode), or on-premise/API licensing?
+Reach out via **[Hugging Face Discussions](https://huggingface.co/Enpeai/enpe-ai-tts/discussions)**.
 
 <p align="center">
-  ⭐ <b>Projeyi faydalı bulduysanız sağ üstten yıldız (Star) vermeyi unutmayın!</b> ⭐
+  ⭐ <b>If you find Enpe AI TTS useful, please star this repository!</b> ⭐
 </p>
